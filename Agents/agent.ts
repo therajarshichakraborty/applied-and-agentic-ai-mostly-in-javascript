@@ -1,3 +1,6 @@
+import dotenv from "dotenv";
+dotenv.config({ encoding: "utf-8" });
+
 import { query } from "@anthropic-ai/claude-agent-sdk";
 
 const provider = (process.env.LLM_PROVIDER ||
