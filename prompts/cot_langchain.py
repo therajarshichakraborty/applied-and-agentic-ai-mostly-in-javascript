@@ -8,7 +8,6 @@ os.environ["OPENAI_API_KEY"] = os.getenv("OPENAI_API_KEY")
 
 llm = ChatOpenAI(model="gpt-3.5-turbo")
 
-## Basic Chain of Thought Prompting
 standard_prompt = PromptTemplate(
     input_variables=["question"],
     template="Answer the following question concisely: {question}.",
@@ -33,7 +32,6 @@ print("\n\nChain of Thought Response:")
 print(cot_response)
 
 
-## Advanced Chain of Thought Techniques
 advanced_cot_prompt = PromptTemplate(
     input_variables=["question"],
     template="""Solve the following problem step by step. For each step:
@@ -54,7 +52,6 @@ complex_question = "A car travels 150 km at 60 km/h, then another 100 km at 50 k
 advanced_cot_response = advanced_cot_chain.invoke(complex_question).content
 print(advanced_cot_response)
 
-## Comparative Analysis
 
 challenging_question = """
 A cylindrical water tank with a radius of 1.5 meters and a height of 4 meters is 2/3 full. 
@@ -70,7 +67,6 @@ print(standard_response)
 print("\nChain of Thought Response:")
 print(cot_response)
 
-## PRoblem Solving using CoT
 
 logical_reasoning_prompt = PromptTemplate(
     input_variables=["scenario"],
