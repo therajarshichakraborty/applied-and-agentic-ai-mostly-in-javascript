@@ -13,7 +13,9 @@ interface StepResult {
   isDone: boolean;
 }
 
-async function chainOfThought(initialPrompt: string) {
+async function chainOfThought(
+  initialPrompt: string
+): Promise<Record<string, any>> {
   let stepCount = 0;
   const maxSteps = 100;
   let isComplete = false;

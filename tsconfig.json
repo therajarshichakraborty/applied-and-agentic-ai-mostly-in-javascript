@@ -6,7 +6,7 @@
     "module": "nodenext",
     "target": "esnext",
     "lib": ["esnext"],
-    "types": ["node"],
+    "types":["bun","node"],
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,

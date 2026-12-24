@@ -4,7 +4,7 @@ import urllib.error
 from typing import List, Dict, Any
 from .. import env
 
-OPENAI_API_KEY =  env.OPENAI_API_KEY
+OPENAI_API_KEY = env.OPENAI_API_KEY
 
 def chain_of_thought(initial_prompt: str) -> Dict[str, Any]:
     step_count = 0

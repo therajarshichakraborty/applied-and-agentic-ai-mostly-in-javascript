@@ -1,6 +1,6 @@
 import OpenAI from "openai";
 
-const default_model = "gpt-5.6-luna";
+const default_model = "gpt-4o-mini";
 
 export function createSummarizeService({
   client = new OpenAI(),
